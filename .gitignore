@@ -1,0 +1,59 @@
+# Dependencies
+node_modules
+**/node_modules
+
+# Environment Variables — NEVER commit these
+.env
+.env.*
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build outputs
+dist
+dist-ssr
+build
+**/dist
+**/build
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-project
+*.sublime-workspace
+
+# Package manager lock files (optional — keep if you want reproducible installs)
+# package-lock.json
+# yarn.lock
+
+# Vercel
+.vercel
+.env
+.env.*
+!.env.example
+!.env.sample
